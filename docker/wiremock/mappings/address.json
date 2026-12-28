@@ -1,0 +1,8 @@
+{
+  "request": { "method": "GET", "urlPathPattern": "/addresses/[0-9-]+" },
+  "response": {
+    "status": 200,
+    "headers": { "Content-Type": "application/json" },
+    "jsonBody": { "street": "Rua Exemplo, 123", "city": "Campo Grande", "state": "MS" }
+  }
+}

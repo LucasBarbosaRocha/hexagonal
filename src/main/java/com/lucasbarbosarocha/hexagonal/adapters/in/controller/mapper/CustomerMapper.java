@@ -6,7 +6,7 @@ import com.lucasbarbosarocha.hexagonal.application.core.domain.Customer;
 import org.mapstruct.Mapper;
 import org.mapstruct.Mapping;
 
-@Mapper(componentModel = "string")
+@Mapper(componentModel = "spring")
 public interface CustomerMapper {
 
     @Mapping(target = "id", ignore = true)
